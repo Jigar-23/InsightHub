@@ -1,0 +1,17 @@
+global:
+  scrape_interval: 10s
+
+scrape_configs:
+  - job_name: insighthub-ingestion
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["ingestion:8100"]
+  - job_name: insighthub-search
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["search:8101"]
+  - job_name: insighthub-recommendation
+    metrics_path: /metrics
+    static_configs:
+      - targets: ["recommendation:8102"]
+

@@ -1,0 +1,2 @@
+"""Shared InsightHub utilities."""
+
